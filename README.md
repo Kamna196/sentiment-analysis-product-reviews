@@ -22,4 +22,5 @@ python sentiment_analysis.py
 ```
 
 ## Results
-
+<img src="fig_confusion_matrix.png" width="420">
+<img src="fig_model_comparison.png" width="520">
