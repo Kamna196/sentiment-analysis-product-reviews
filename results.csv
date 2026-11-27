@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1
+Baseline: always predict the majority class,0.599,0.0,0.0,0.0
+Naive Bayes + TF-IDF (stop words removed),0.677,0.714,0.323,0.444
+Naive Bayes + TF-IDF (stop words kept),0.649,0.745,0.188,0.3
+Logistic Regression + TF-IDF (stop words kept),0.7,0.694,0.452,0.547
+Logistic Regression + TF-IDF unigrams+bigrams,0.696,0.699,0.425,0.528
