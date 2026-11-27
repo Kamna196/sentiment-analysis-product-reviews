@@ -22,5 +22,4 @@ python sentiment_analysis.py
 ```
 
 ## Results
-![Confusion matrix](images/fig_confusion_matrix.png)
-![Model comparison](images/fig_model_comparison.png)
+
